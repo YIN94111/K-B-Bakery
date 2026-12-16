@@ -1,0 +1,6 @@
+{
+  "name": "KŌBŌ 蛋糕室 — 手機訂購 App",
+  "description": "KŌBŌ 蛋糕室手工烘焙訂購、會員集點、票券管理與青田街門市內用訂位應用程式。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

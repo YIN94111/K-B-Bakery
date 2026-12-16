@@ -1,0 +1,503 @@
+<!DOCTYPE html><html lang="zh-Hant"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KŌBŌ App — 訂購與結帳</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="9d2605f0330480ce===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'light-primary': '#444B33',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#5C6349',
+        'light-on-primary-container': '#D7DFBE',
+        'light-secondary': '#5D6053',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#E2E4D4',
+        'light-on-secondary-container': '#636659',
+        'light-tertiary': '#564352',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#6F5A6A',
+        'light-on-tertiary-container': '#EFD4E7',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FCF9F5',
+        'light-on-background': '#1C1C19',
+        'light-surface': '#FCF9F5',
+        'light-surface-dim': '#DCDAD6',
+        'light-surface-bright': '#FCF9F5',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F6F3EF',
+        'light-surface-container': '#F0EDE9',
+        'light-surface-container-high': '#EBE8E4',
+        'light-surface-container-highest': '#E5E2DE',
+        'light-on-surface': '#1C1C19',
+        'light-surface-variant': '#E3E3D7',
+        'light-on-surface-variant': '#46483F',
+        'light-outline': '#77786E',
+        'light-outline-variant': '#C7C7BC',
+        'light-inverse-surface': '#31302E',
+        'light-inverse-on-surface': '#F3F0EC',
+        'light-inverse-primary': '#C3CAAA',
+        'dark-primary': '#C3CAAA',
+        'dark-on-primary': '#2C331D',
+        'dark-primary-container': '#5C6349',
+        'dark-on-primary-container': '#D7DFBE',
+        'dark-secondary': '#C6C8B9',
+        'dark-on-secondary': '#2F3227',
+        'dark-secondary-container': '#45483C',
+        'dark-on-secondary-container': '#B5B6A8',
+        'dark-tertiary': '#D9BFD2',
+        'dark-on-tertiary': '#3D2B39',
+        'dark-tertiary-container': '#6F5A6A',
+        'dark-on-tertiary-container': '#EFD4E7',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#131311',
+        'dark-on-background': '#E5E2DE',
+        'dark-surface': '#131311',
+        'dark-surface-dim': '#131311',
+        'dark-surface-bright': '#3A3937',
+        'dark-surface-container-lowest': '#0E0E0C',
+        'dark-surface-container-low': '#1C1C19',
+        'dark-surface-container': '#20201D',
+        'dark-surface-container-high': '#2A2A28',
+        'dark-surface-container-highest': '#353532',
+        'dark-on-surface': '#E5E2DE',
+        'dark-surface-variant': '#46483F',
+        'dark-on-surface-variant': '#C7C7BC',
+        'dark-outline': '#919187',
+        'dark-outline-variant': '#46483F',
+        'dark-inverse-surface': '#E5E2DE',
+        'dark-inverse-on-surface': '#31302E',
+        'dark-inverse-primary': '#5A6147',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '2px',
+        'DEFAULT': '4px',
+        'md': '8px',
+        'lg': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '48px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant"', 'sans-serif'],
+        'headline': ['"Cormorant"', 'sans-serif'],
+        'title': ['"Cormorant"', 'sans-serif'],
+        'body': ['"PT Sans"', 'sans-serif'],
+        'label': ['"PT Mono"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '0.5px', fontWeight: '500' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '0px', fontWeight: '500' }],
+        'headline-lg': ['40px', { lineHeight: '46px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '500' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '500' }],
+        'title-lg': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-sm': ['14px', { lineHeight: '20px', letterSpacing: '0.4px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '0.6px', fontWeight: '700' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '180ms',
+        'surface-enter': '300ms',
+        'surface-exit': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,400;0,500;0,600;1,400&amp;family=PT+Mono&amp;family=PT+Sans:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface-container text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col bg-light-surface-container text-light-on-surface pb-10">
+
+    <!-- Task Flow Header with Back Link -->
+    <header class="px-4 pt-5 pb-4 bg-light-surface-container border-b border-light-outline-variant flex items-center gap-3">
+      <a href="../app-cart/AppCart.html" aria-label="返回購物車" class="w-9 h-9 rounded-full border border-light-outline-variant bg-light-surface-container-lowest inline-flex items-center justify-center text-light-on-surface">
+        <span class="material-symbols-outlined text-body-lg" aria-hidden="true">west</span>
+      </a>
+      <h1 data-component-id="typography-headline" data-component-type="typography" data-component-variant="display" data-design-text-token="headline-lg-mobile" class="font-headline text-headline-lg-mobile text-light-on-surface">
+        訂購與結帳
+      </h1>
+    </header>
+
+    <main class="flex-1 px-4 pt-4">
+      <form id="app-checkout-form" class="flex flex-col gap-4">
+
+        <!-- Order Summary Accordion Card -->
+        <section class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-4 flex flex-col gap-3">
+          <button type="button" id="co-items-toggle" aria-expanded="false" class="w-full flex items-center justify-between gap-2 text-left">
+            <span id="co-items-count" class="font-body text-label-lg text-light-on-surface" data-design-text-token="label-lg">訂購品項（0 件）</span>
+            <span class="flex items-center gap-1.5">
+              <span id="co-total-top" class="font-label text-title-lg text-light-on-surface tabular-nums" data-design-text-token="title-lg">NT$ 0</span>
+              <span id="co-items-chevron" class="material-symbols-outlined text-body-lg text-light-on-surface-variant transition-transform duration-state-change ease-state-change" aria-hidden="true">expand_more</span>
+            </span>
+          </button>
+
+          <div id="co-items-panel" class="hidden border-t border-light-outline-variant pt-3 flex flex-col gap-2.5">
+            <div class="flex items-center gap-3">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBIddmFA0_wnRNTLl7cwaw-D7mV2km4e0CiZ7gX2eY-aabbvDD6Mz9mUNxl_H93VWtDQX5CuSApdCcAfn9xTb8dqe4Z6cxCZ3QNXgBZyNpfPkN_uCejH8htsYURVn8FJcVm0I1gp7n2qlD-eLsUOzlZJr6ZOHK1VftJQe3-zAsorGjBOZiy_sGI37qsvEZ35Cv3tAOQzAEhnY8ufGgii-PDBztgBie1hyyHl0rcYVeCcDmw09IqfS9qQnM" alt="無花果伯爵茶戚風" class="w-12 h-12 rounded-DEFAULT object-cover shrink-0" data-stitch-original-src="fe3d387978993ac6===../../images/cake_fig_earlgrey.jpg">
+              <div class="flex-1 flex flex-col gap-0.5">
+                <p class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">無花果伯爵茶戚風（6 吋）× 1</p>
+                <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">附蜂蠟細燭</span>
+              </div>
+              <span class="font-label text-body-md text-light-on-surface tabular-nums shrink-0" data-design-text-token="body-md">NT$ 1,380</span>
+            </div>
+
+            <div class="flex items-center gap-3">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAuj3ZoVmhKQVTATE2CIHRULw_TWtMBdVNiJtFqhakSjua4VsPIpvRq1GX4rETYt0mmbC3xELz9KGwloO-YpMNPMzS2s04YghTZwEByN6OctrQ3OlBbZsgCQaqabYgGqnWr7A5tXga82kLWRBW5RxD3nN5SRi83y7E4dIfwEYu_wVHjVNdhwi4pylN7LxLNvfWjRraDSsfqPMZKQZOsHOyihQd1QH0GQcdyOBSogaH_wMePxoCeRp-tVq0" alt="宇治抹茶栗子生乳捲" class="w-12 h-12 rounded-DEFAULT object-cover shrink-0" data-stitch-original-src="9547d4b130cb70da===../../images/cake_matcha_roll.jpg">
+              <div class="flex-1 flex flex-col gap-0.5">
+                <p class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">宇治抹茶栗子生乳捲 × 1</p>
+                <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">整條裝 · 冷藏保鮮袋</span>
+              </div>
+              <span class="font-label text-body-md text-light-on-surface tabular-nums shrink-0" data-design-text-token="body-md">NT$ 780</span>
+            </div>
+          </div>
+        </section>
+
+        <!-- Delivery / Pickup Method & Schedule -->
+        <section class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-4 flex flex-col gap-3">
+          <h2 class="font-body text-label-lg text-light-on-surface" data-design-text-token="label-lg">1. 取貨與配送方式</h2>
+          <div class="flex flex-col gap-2">
+            <label class="co-ship-opt flex items-center justify-between p-3 rounded-DEFAULT border border-light-primary bg-light-surface cursor-pointer">
+              <span class="flex items-center gap-2 font-body text-body-md text-light-on-surface">
+                <input type="radio" name="co-ship" value="pickup" checked class="text-light-primary focus:ring-0">
+                <span>青田街門市自取</span>
+              </span>
+              <span class="font-label text-label-sm text-light-primary tabular-nums" data-design-text-token="label-sm">NT$ 0</span>
+            </label>
+            <label class="co-ship-opt flex items-center justify-between p-3 rounded-DEFAULT border border-light-outline-variant bg-light-surface cursor-pointer">
+              <span class="flex items-center gap-2 font-body text-body-md text-light-on-surface">
+                <input type="radio" name="co-ship" value="delivery" class="text-light-primary focus:ring-0">
+                <span>黑貓低溫宅配</span>
+              </span>
+              <span class="font-label text-label-sm text-light-on-surface-variant tabular-nums" data-design-text-token="label-sm">+NT$ 180</span>
+            </label>
+          </div>
+
+          <div id="co-delivery-fields" class="hidden flex flex-col gap-2">
+            <label for="co-address" class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">宅配收件地址</label>
+            <input id="co-address" type="text" placeholder="請輸入縣市、區域與完整地址" class="w-full px-3.5 py-2 rounded-DEFAULT border border-light-outline-variant bg-light-surface text-light-on-surface font-body text-body-md placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-0">
+          </div>
+
+          <div class="flex flex-col gap-2">
+            <label id="co-date-label" for="co-date" class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">取貨日期</label>
+            <input id="co-date" type="date" value="2026-12-13" required class="w-full px-3.5 py-2 rounded-DEFAULT border border-light-outline-variant bg-light-surface text-light-on-surface font-body text-body-md focus:border-light-primary focus:ring-0">
+          </div>
+          <div class="flex flex-col gap-2">
+            <label id="co-time-label" for="co-time" class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">取貨時段</label>
+            <select id="co-time" class="w-full px-3.5 py-2 rounded-DEFAULT border border-light-outline-variant bg-light-surface text-light-on-surface font-body text-body-md focus:border-light-primary focus:ring-0">
+              <option value="12:00 – 14:00">12:00 – 14:00</option>
+              <option value="14:00 – 17:00">14:00 – 17:00</option>
+              <option value="17:00 – 19:00">17:00 – 19:00</option>
+            </select>
+          </div>
+        </section>
+
+        <!-- Recipient Contact -->
+        <section class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-4 flex flex-col gap-3">
+          <h2 class="font-body text-label-lg text-light-on-surface" data-design-text-token="label-lg">2. 取貨／收件人資訊與小卡</h2>
+          <input id="co-name" type="text" required placeholder="取貨／收件人姓名（例如：林語彤）" class="w-full px-3.5 py-2 rounded-DEFAULT border border-light-outline-variant bg-light-surface text-light-on-surface font-body text-body-md placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-0">
+          <input id="co-phone" type="tel" required placeholder="聯絡手機（0912-345-678）" class="w-full px-3.5 py-2 rounded-DEFAULT border border-light-outline-variant bg-light-surface text-light-on-surface font-body text-body-md placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-0">
+          <input id="co-note" type="text" maxlength="30" placeholder="免費代寫祝福小卡（選填，30 字內）" class="w-full px-3.5 py-2 rounded-DEFAULT border border-light-outline-variant bg-light-surface text-light-on-surface font-body text-body-md placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-0">
+        </section>
+
+        <!-- Coupon / Promo Code -->
+        <section class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-4 flex flex-col gap-3">
+          <div class="flex items-center justify-between">
+            <h2 class="font-body text-label-lg text-light-on-surface" data-design-text-token="label-lg">3. 使用優惠券</h2>
+            <span id="co-discount-badge" class="hidden font-label text-label-sm text-light-primary tabular-nums" data-design-text-token="label-sm">-NT$ 0</span>
+          </div>
+
+          <div class="flex flex-col gap-2">
+            <label for="co-coupon" class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">選擇帳戶優惠券（可用 1 張）</label>
+            <select id="co-coupon" class="w-full px-3.5 py-2 rounded-DEFAULT border border-light-outline-variant bg-light-surface text-light-on-surface font-body text-body-md focus:border-light-primary focus:ring-0">
+              <option value="0">不使用優惠券</option>
+              <option value="100">KŌBŌ 之友專屬禮券（折抵 NT$ 100）</option>
+            </select>
+          </div>
+
+          <div class="flex items-center gap-2">
+            <label for="co-promo" class="sr-only">輸入優惠代碼</label>
+            <input id="co-promo" type="text" placeholder="或輸入優惠代碼（例：KOBO100）" class="flex-1 px-3.5 py-2 rounded-DEFAULT border border-light-outline-variant bg-light-surface text-light-on-surface font-body text-body-md placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-0">
+            <button type="button" id="co-apply-promo" class="shrink-0 px-4 py-2 rounded-DEFAULT border border-light-primary text-light-primary font-body text-label-lg hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change">
+              <span data-design-text-token="label-lg">套用</span>
+            </button>
+          </div>
+          <p id="co-coupon-msg" class="hidden font-label text-label-sm text-light-primary" data-design-text-token="label-sm"></p>
+        </section>
+
+        <!-- Payment Method -->
+        <section class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-4 flex flex-col gap-3">
+          <h2 class="font-body text-label-lg text-light-on-surface" data-design-text-token="label-lg">4. 付款方式</h2>
+          <div class="flex flex-col gap-2">
+            <label class="flex items-center justify-between p-3 rounded-DEFAULT border border-light-primary bg-light-surface cursor-pointer">
+              <span class="flex items-center gap-2 font-body text-body-md text-light-on-surface">
+                <input type="radio" name="pay" value="Apple Pay" checked class="text-light-primary focus:ring-0">
+                <span>Apple Pay</span>
+              </span>
+              <span class="font-label text-label-sm text-light-primary" data-design-text-token="label-sm">快速結帳</span>
+            </label>
+            <label class="flex items-center justify-between p-3 rounded-DEFAULT border border-light-outline-variant bg-light-surface cursor-pointer">
+              <span class="flex items-center gap-2 font-body text-body-md text-light-on-surface">
+                <input type="radio" name="pay" value="信用卡線上付款" class="text-light-primary focus:ring-0">
+                <span>信用卡線上付款</span>
+              </span>
+            </label>
+            <label class="flex items-center justify-between p-3 rounded-DEFAULT border border-light-outline-variant bg-light-surface cursor-pointer">
+              <span class="flex items-center gap-2 font-body text-body-md text-light-on-surface">
+                <input type="radio" name="pay" value="門市取貨付款" class="text-light-primary focus:ring-0">
+                <span>門市取貨付款</span>
+              </span>
+            </label>
+          </div>
+        </section>
+
+        <!-- Submit CTA Link -->
+        <a id="co-submit-btn" href="../app-order-complete/AppOrderComplete.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center px-6 py-4 rounded-DEFAULT bg-light-primary text-light-on-primary font-body text-label-lg hover:bg-light-primary-container transition-colors duration-state-change ease-state-change">
+          <span id="co-submit-label" data-design-text-token="label-lg">確認付款 · NT$ 2,160</span>
+        </a>
+
+      </form>
+    </main>
+
+  </div>
+
+  <script data-stitch-original-script="fe3d387978993ac6===../../images/cake_fig_earlgrey.jpg">
+    (function () {
+      var itemsToggle = document.getElementById('co-items-toggle');
+      var itemsPanel = document.getElementById('co-items-panel');
+      var itemsChevron = document.getElementById('co-items-chevron');
+      if (itemsToggle && itemsPanel) {
+        itemsToggle.addEventListener('click', function () {
+          var expanded = itemsToggle.getAttribute('aria-expanded') === 'true';
+          itemsToggle.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+          itemsPanel.classList.toggle('hidden', expanded);
+          if (itemsChevron) itemsChevron.classList.toggle('rotate-180', !expanded);
+        });
+      }
+
+      var form = document.getElementById('app-checkout-form');
+      var box = document.getElementById('co-confirm');
+      var sum = document.getElementById('co-summary');
+      var shipRadios = document.querySelectorAll('input[name="co-ship"]');
+      var deliveryFields = document.getElementById('co-delivery-fields');
+      var addressInput = document.getElementById('co-address');
+      var dateLabel = document.getElementById('co-date-label');
+      var timeLabel = document.getElementById('co-time-label');
+      var totalTop = document.getElementById('co-total-top');
+      var submitLabel = document.getElementById('co-submit-label');
+      var couponSelect = document.getElementById('co-coupon');
+      var promoInput = document.getElementById('co-promo');
+      var applyPromoBtn = document.getElementById('co-apply-promo');
+      var discountBadge = document.getElementById('co-discount-badge');
+      var couponMsg = document.getElementById('co-coupon-msg');
+      var itemsCountEl = document.getElementById('co-items-count');
+      var submitBtn = document.getElementById('co-submit-btn');
+      var cartItems = [];
+      var shipMode = 'pickup';
+      var baseSubtotal = 0;
+      var shipFee = 0;
+      var discount = 0;
+
+      function readCart() {
+        try {
+          var qs = new URLSearchParams(window.location.search).get('kobo_s');
+          if (qs) {
+            var data = JSON.parse(qs);
+            if (data && Array.isArray(data.cart)) return data.cart;
+          }
+        } catch (e) {}
+        try {
+          var raw = localStorage.getItem('kobo_cart');
+          if (raw) {
+            var parsed = JSON.parse(raw);
+            if (Array.isArray(parsed)) return parsed;
+          }
+        } catch (e) {}
+        try {
+          if (window.name && window.name.indexOf('KOBO_STORE:') === 0) {
+            var obj = JSON.parse(window.name.slice(11));
+            if (obj && Array.isArray(obj.cart)) return obj.cart;
+          }
+        } catch (e) {}
+        return [];
+      }
+
+      function renderCheckoutItems() {
+        cartItems = readCart();
+        var totalQty = 0;
+        var subtotal = 0;
+        if (itemsPanel) {
+          itemsPanel.innerHTML = '';
+          if (!cartItems.length) {
+            itemsPanel.innerHTML =
+              '<div class="py-2 flex items-center justify-between gap-2">' +
+                '<span class="font-body text-body-md text-light-on-surface-variant">購物車目前沒有品項</span>' +
+                '<a href="../app-home/AppHome.html" class="font-label text-label-sm text-light-primary underline">前往選購</a>' +
+              '</div>';
+          } else {
+            cartItems.forEach(function (item) {
+              var qty = parseInt(item.qty, 10) || 1;
+              var unitPrice = parseInt(item.price, 10) || 0;
+              var lineTotal = unitPrice * qty;
+              totalQty += qty;
+              subtotal += lineTotal;
+              var row = document.createElement('div');
+              row.className = 'flex items-center gap-3';
+              row.innerHTML =
+                '<img src="' + (item.img || 'https://lh3.googleusercontent.com/aida/ALJJyrBIddmFA0_wnRNTLl7cwaw-D7mV2km4e0CiZ7gX2eY-aabbvDD6Mz9mUNxl_H93VWtDQX5CuSApdCcAfn9xTb8dqe4Z6cxCZ3QNXgBZyNpfPkN_uCejH8htsYURVn8FJcVm0I1gp7n2qlD-eLsUOzlZJr6ZOHK1VftJQe3-zAsorGjBOZiy_sGI37qsvEZ35Cv3tAOQzAEhnY8ufGgii-PDBztgBie1hyyHl0rcYVeCcDmw09IqfS9qQnM') + '" alt="' + (item.name || '') + '" class="w-12 h-12 rounded-DEFAULT object-cover shrink-0" />' +
+                '<div class="flex-1 flex flex-col gap-0.5 min-w-0">' +
+                  '<p class="font-body text-body-md text-light-on-surface">' + (item.name || '') + ' × ' + qty + '</p>' +
+                  '<span class="font-label text-label-sm text-light-on-surface-variant">' + (item.meta || '當日新鮮烘焙') + '</span>' +
+                '</div>' +
+                '<span class="font-label text-body-md text-light-on-surface tabular-nums shrink-0">NT$ ' + lineTotal.toLocaleString('en-US') + '</span>';
+              itemsPanel.appendChild(row);
+            });
+          }
+        }
+        baseSubtotal = subtotal;
+        if (itemsCountEl) itemsCountEl.textContent = '訂購品項（' + totalQty + ' 件）';
+        updateTotal();
+      }
+
+      function updateTotal() {
+        var total = baseSubtotal > 0 ? Math.max(0, baseSubtotal + shipFee - discount) : 0;
+        var formatted = 'NT$ ' + total.toLocaleString('en-US');
+        if (totalTop) totalTop.textContent = formatted;
+        if (submitLabel) submitLabel.textContent = '確認付款 · ' + formatted;
+        if (discountBadge) {
+          discountBadge.textContent = '-NT$ ' + discount.toLocaleString('en-US');
+          discountBadge.classList.toggle('hidden', discount === 0 || baseSubtotal === 0);
+        }
+      }
+
+      renderCheckoutItems();
+      window.addEventListener('pageshow', renderCheckoutItems);
+      window.addEventListener('storage', renderCheckoutItems);
+
+      if (couponSelect) {
+        couponSelect.addEventListener('change', function () {
+          discount = parseInt(couponSelect.value, 10) || 0;
+          if (couponMsg) {
+            if (discount > 0) {
+              couponMsg.textContent = '已套用優惠券，折抵 NT$ ' + discount;
+              couponMsg.classList.remove('hidden');
+            } else {
+              couponMsg.classList.add('hidden');
+            }
+          }
+          updateTotal();
+        });
+      }
+
+      if (applyPromoBtn && promoInput) {
+        applyPromoBtn.addEventListener('click', function () {
+          var code = promoInput.value.trim().toUpperCase();
+          if (code === 'KOBO100' || code === 'KOBO') {
+            discount = 100;
+            if (couponSelect) couponSelect.value = '0';
+            if (couponMsg) {
+              couponMsg.textContent = '優惠碼 ' + code + ' 已套用，折抵 NT$ 100';
+              couponMsg.classList.remove('hidden');
+            }
+          } else if (code) {
+            discount = 0;
+            if (couponMsg) {
+              couponMsg.textContent = '查無此優惠代碼，請確認後重試（可輸入 KOBO100）';
+              couponMsg.classList.remove('hidden');
+            }
+          }
+          updateTotal();
+        });
+      }
+
+      shipRadios.forEach(function (radio) {
+        radio.addEventListener('change', function () {
+          shipMode = radio.value;
+          var isDelivery = shipMode === 'delivery';
+          shipFee = isDelivery ? 180 : 0;
+          if (deliveryFields) deliveryFields.classList.toggle('hidden', !isDelivery);
+          if (addressInput) addressInput.required = isDelivery;
+          if (dateLabel) dateLabel.textContent = isDelivery ? '希望到貨日期' : '取貨日期';
+          if (timeLabel) timeLabel.textContent = isDelivery ? '希望配送時段' : '取貨時段';
+          updateTotal();
+          document.querySelectorAll('.co-ship-opt').forEach(function (opt) {
+            var inp = opt.querySelector('input');
+            if (inp && inp.checked) {
+              opt.classList.remove('border-light-outline-variant');
+              opt.classList.add('border-light-primary');
+            } else {
+              opt.classList.remove('border-light-primary');
+              opt.classList.add('border-light-outline-variant');
+            }
+          });
+        });
+      });
+
+      if (submitBtn) {
+        submitBtn.addEventListener('click', function () {
+          var d = document.getElementById('co-date').value;
+          var t = document.getElementById('co-time').value;
+          var addr = addressInput ? addressInput.value : '';
+          var payChecked = document.querySelector('input[name="pay"]:checked');
+          var payVal = payChecked ? payChecked.value : 'Apple Pay';
+          var total = baseSubtotal > 0 ? Math.max(0, baseSubtotal + shipFee - discount) : 0;
+          try { localStorage.setItem('kobo_last_order', JSON.stringify(cartItems)); } catch (e) {}
+          try { localStorage.setItem('kobo_cart', JSON.stringify([])); } catch (e) {}
+          try {
+            var obj = { cart: [], liked: [], lastOrder: cartItems };
+            if (window.name && window.name.indexOf('KOBO_STORE:') === 0) {
+              var prev = JSON.parse(window.name.slice(11));
+              if (prev && Array.isArray(prev.liked)) obj.liked = prev.liked;
+            }
+            window.name = 'KOBO_STORE:' + JSON.stringify(obj);
+          } catch (e) {}
+          var q = new URLSearchParams({
+            mode: shipMode,
+            date: d,
+            time: t,
+            addr: addr,
+            pay: payVal,
+            total: String(total)
+          });
+          submitBtn.setAttribute('href', '../app-order-complete/AppOrderComplete.html?' + q.toString());
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>

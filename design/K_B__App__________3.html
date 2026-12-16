@@ -1,0 +1,603 @@
+<!DOCTYPE html><html lang="zh-Hant"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KŌBŌ App — 蛋糕商品列表</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="9d2605f0330480ce===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'light-primary': '#444B33',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#5C6349',
+        'light-on-primary-container': '#D7DFBE',
+        'light-secondary': '#5D6053',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#E2E4D4',
+        'light-on-secondary-container': '#636659',
+        'light-tertiary': '#564352',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#6F5A6A',
+        'light-on-tertiary-container': '#EFD4E7',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FCF9F5',
+        'light-on-background': '#1C1C19',
+        'light-surface': '#FCF9F5',
+        'light-surface-dim': '#DCDAD6',
+        'light-surface-bright': '#FCF9F5',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F6F3EF',
+        'light-surface-container': '#F0EDE9',
+        'light-surface-container-high': '#EBE8E4',
+        'light-surface-container-highest': '#E5E2DE',
+        'light-on-surface': '#1C1C19',
+        'light-surface-variant': '#E3E3D7',
+        'light-on-surface-variant': '#46483F',
+        'light-outline': '#77786E',
+        'light-outline-variant': '#C7C7BC',
+        'light-inverse-surface': '#31302E',
+        'light-inverse-on-surface': '#F3F0EC',
+        'light-inverse-primary': '#C3CAAA',
+        'dark-primary': '#C3CAAA',
+        'dark-on-primary': '#2C331D',
+        'dark-primary-container': '#5C6349',
+        'dark-on-primary-container': '#D7DFBE',
+        'dark-secondary': '#C6C8B9',
+        'dark-on-secondary': '#2F3227',
+        'dark-secondary-container': '#45483C',
+        'dark-on-secondary-container': '#B5B6A8',
+        'dark-tertiary': '#D9BFD2',
+        'dark-on-tertiary': '#3D2B39',
+        'dark-tertiary-container': '#6F5A6A',
+        'dark-on-tertiary-container': '#EFD4E7',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#131311',
+        'dark-on-background': '#E5E2DE',
+        'dark-surface': '#131311',
+        'dark-surface-dim': '#131311',
+        'dark-surface-bright': '#3A3937',
+        'dark-surface-container-lowest': '#0E0E0C',
+        'dark-surface-container-low': '#1C1C19',
+        'dark-surface-container': '#20201D',
+        'dark-surface-container-high': '#2A2A28',
+        'dark-surface-container-highest': '#353532',
+        'dark-on-surface': '#E5E2DE',
+        'dark-surface-variant': '#46483F',
+        'dark-on-surface-variant': '#C7C7BC',
+        'dark-outline': '#919187',
+        'dark-outline-variant': '#46483F',
+        'dark-inverse-surface': '#E5E2DE',
+        'dark-inverse-on-surface': '#31302E',
+        'dark-inverse-primary': '#5A6147',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '2px',
+        'DEFAULT': '4px',
+        'md': '8px',
+        'lg': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '48px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant"', 'sans-serif'],
+        'headline': ['"Cormorant"', 'sans-serif'],
+        'title': ['"Cormorant"', 'sans-serif'],
+        'body': ['"PT Sans"', 'sans-serif'],
+        'label': ['"PT Mono"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '0.5px', fontWeight: '500' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '0px', fontWeight: '500' }],
+        'headline-lg': ['40px', { lineHeight: '46px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '500' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '500' }],
+        'title-lg': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-sm': ['14px', { lineHeight: '20px', letterSpacing: '0.4px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '0.6px', fontWeight: '700' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '180ms',
+        'surface-enter': '300ms',
+        'surface-exit': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,400;0,500;0,600;1,400&amp;family=PT+Mono&amp;family=PT+Sans:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface-container text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col bg-light-surface-container text-light-on-surface pb-24">
+
+    <!-- Top Header & Search -->
+    <header class="px-4 pt-5 pb-3 bg-light-surface-container sticky top-0 z-20 flex flex-col gap-3">
+      <div class="flex items-center justify-between gap-2">
+        <div class="flex items-center gap-2">
+          <a href="../app-home/AppHome.html" aria-label="返回首頁" class="w-8 h-8 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface inline-flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-body-lg" aria-hidden="true">arrow_back</span>
+          </a>
+          <h1 data-component-id="typography-headline" data-component-type="typography" data-component-variant="display" data-design-text-token="headline-lg-mobile" class="font-headline text-headline-lg-mobile text-light-on-surface">
+            蛋糕</h1>
+        </div>
+        <span id="catalog-count" class="font-label text-label-sm text-light-on-surface-variant tabular-nums shrink-0" data-design-text-token="label-sm">
+          06 ITEMS
+        </span>
+      </div>
+
+      <div class="flex items-center gap-2.5 bg-light-surface-container-lowest border border-light-outline-variant rounded-full px-4 py-2">
+        <span class="material-symbols-outlined text-body-lg text-light-primary" aria-hidden="true">search</span>
+        <label for="catalog-search" class="sr-only">搜尋蛋糕品項</label>
+        <input id="catalog-search" type="search" placeholder="搜尋戚風、生乳捲、巴斯克..." class="w-full bg-transparent border-0 p-0 font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:ring-0">
+      </div>
+
+      <!-- Category Chips -->
+      <div class="flex items-center gap-2 overflow-x-auto pb-1" role="tablist" aria-label="蛋糕子分類">
+        <button type="button" role="tab" aria-selected="true" data-filter="all" class="cat-chip shrink-0 px-3.5 py-1.5 rounded-full bg-light-primary text-light-on-primary font-body text-label-lg">
+          <span data-design-text-token="label-lg">全部</span>
+        </button>
+        <button type="button" role="tab" aria-selected="false" data-filter="chiffon" class="cat-chip shrink-0 px-3.5 py-1.5 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-body text-label-lg">
+          <span data-design-text-token="label-lg">戚風蛋糕</span>
+        </button>
+        <button type="button" role="tab" aria-selected="false" data-filter="roll" class="cat-chip shrink-0 px-3.5 py-1.5 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-body text-label-lg">
+          <span data-design-text-token="label-lg">生乳捲</span>
+        </button>
+        <button type="button" role="tab" aria-selected="false" data-filter="basque" class="cat-chip shrink-0 px-3.5 py-1.5 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-body text-label-lg">
+          <span data-design-text-token="label-lg">巴斯克與千層</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- 2-Column Mobile Product Grid -->
+    <main class="flex-1 px-4 pt-2 flex flex-col gap-3">
+      <!-- Sort Order Bar -->
+      <div class="flex items-center justify-between">
+        <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">排列方式</span>
+        <div class="inline-flex items-center gap-1.5 bg-light-surface-container-lowest border border-light-outline-variant rounded-full px-3 py-1">
+          <span class="material-symbols-outlined text-body-md text-light-primary" aria-hidden="true">swap_vert</span>
+          <label for="catalog-sort" class="sr-only">商品排列順序</label>
+          <select id="catalog-sort" class="bg-transparent border-0 p-0 pr-5 font-body text-label-lg text-light-on-surface focus:ring-0">
+            <option value="default">預設推薦</option>
+            <option value="price-asc">價格：低到高</option>
+            <option value="price-desc">價格：高到低</option>
+          </select>
+        </div>
+      </div>
+
+      <div id="catalog-grid" class="grid grid-cols-2 gap-3 items-stretch">
+
+        <!-- 01 -->
+        <article data-order="1" data-price="1380" data-cat="chiffon" data-name="無花果伯爵茶戚風" class="catalog-card bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden flex flex-col justify-between">
+          <div>
+            <div class="relative h-28 bg-light-surface-container">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBIddmFA0_wnRNTLl7cwaw-D7mV2km4e0CiZ7gX2eY-aabbvDD6Mz9mUNxl_H93VWtDQX5CuSApdCcAfn9xTb8dqe4Z6cxCZ3QNXgBZyNpfPkN_uCejH8htsYURVn8FJcVm0I1gp7n2qlD-eLsUOzlZJr6ZOHK1VftJQe3-zAsorGjBOZiy_sGI37qsvEZ35Cv3tAOQzAEhnY8ufGgii-PDBztgBie1hyyHl0rcYVeCcDmw09IqfS9qQnM" alt="無花果伯爵茶戚風" class="w-full h-full object-cover" data-stitch-original-src="fe3d387978993ac6===../../images/cake_fig_earlgrey.jpg">
+              <button type="button" aria-label="收藏無花果伯爵茶戚風" class="fav-btn absolute top-2 right-2 w-7 h-7 rounded-full bg-light-surface-container-lowest/90 text-light-on-surface-variant inline-flex items-center justify-center">
+                <span class="material-symbols-outlined text-body-md" aria-hidden="true">favorite_border</span>
+              </button>
+            </div>
+            <div class="p-3">
+              <h2 class="font-body text-title-sm text-light-on-surface" data-design-text-token="title-sm">無花果伯爵戚風</h2>
+              <p class="font-label text-label-sm text-light-on-surface-variant mt-0.5" data-design-text-token="label-sm">6 吋 / 切片</p>
+            </div>
+          </div>
+          <div class="px-3 pb-3 flex items-center justify-between">
+            <span class="font-label text-body-md text-light-on-surface tabular-nums" data-design-text-token="body-md">NT$1,380</span>
+            <button type="button" aria-label="加入購物車" class="add-btn w-8 h-8 rounded-full bg-light-primary text-light-on-primary inline-flex items-center justify-center">
+              <span class="material-symbols-outlined text-body-lg" aria-hidden="true">add</span>
+            </button>
+          </div>
+        </article>
+
+        <!-- 02 -->
+        <article data-order="2" data-price="780" data-cat="roll" data-name="宇治抹茶栗子生乳捲" class="catalog-card bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden flex flex-col justify-between">
+          <div>
+            <div class="relative h-28 bg-light-surface-container">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAuj3ZoVmhKQVTATE2CIHRULw_TWtMBdVNiJtFqhakSjua4VsPIpvRq1GX4rETYt0mmbC3xELz9KGwloO-YpMNPMzS2s04YghTZwEByN6OctrQ3OlBbZsgCQaqabYgGqnWr7A5tXga82kLWRBW5RxD3nN5SRi83y7E4dIfwEYu_wVHjVNdhwi4pylN7LxLNvfWjRraDSsfqPMZKQZOsHOyihQd1QH0GQcdyOBSogaH_wMePxoCeRp-tVq0" alt="宇治抹茶栗子生乳捲" class="w-full h-full object-cover" data-stitch-original-src="9547d4b130cb70da===../../images/cake_matcha_roll.jpg">
+              <button type="button" aria-label="收藏宇治抹茶栗子生乳捲" class="fav-btn absolute top-2 right-2 w-7 h-7 rounded-full bg-light-surface-container-lowest/90 text-light-on-surface-variant inline-flex items-center justify-center">
+                <span class="material-symbols-outlined text-body-md" aria-hidden="true">favorite_border</span>
+              </button>
+            </div>
+            <div class="p-3">
+              <h2 class="font-body text-title-sm text-light-on-surface" data-design-text-token="title-sm">宇治抹茶生乳捲</h2>
+              <p class="font-label text-label-sm text-light-on-surface-variant mt-0.5" data-design-text-token="label-sm">整條 / 切片</p>
+            </div>
+          </div>
+          <div class="px-3 pb-3 flex items-center justify-between">
+            <span class="font-label text-body-md text-light-on-surface tabular-nums" data-design-text-token="body-md">NT$780</span>
+            <button type="button" aria-label="加入購物車" class="add-btn w-8 h-8 rounded-full bg-light-primary text-light-on-primary inline-flex items-center justify-center">
+              <span class="material-symbols-outlined text-body-lg" aria-hidden="true">add</span>
+            </button>
+          </div>
+        </article>
+
+        <!-- 03 -->
+        <article data-order="3" data-price="1180" data-cat="basque" data-name="焙茶焦糖巴斯克" class="catalog-card bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden flex flex-col justify-between">
+          <div>
+            <div class="relative h-28 bg-light-surface-container">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrC5j4mgTur-Z38woLAvfS_xVFSd0SsqqoDD3w6hIg78ErlFOQ_Tf5GE0ktUN1PoAG6Ei-9QlYa4tgGSRfwcX4q7ygouuqoEdLTNZFvCh2vS-3cx9dgYrrGjzyHH5kxFwrgdiZktH9sN_dQNdjklRxveeypChE6aLULQgR3v1feUG-10ABT_cRCw4wty7R77lYxkxxdxslbYVwSF0htxzBibBLyguBpmvWWGTr6wgjoBVLdZPVHkTQ8MM1tdTaY" alt="焙茶焦糖巴斯克" class="w-full h-full object-cover" data-stitch-original-src="e374db93d7b14914===../../images/cake_hojicha_basque.jpg">
+              <button type="button" aria-label="收藏焙茶焦糖巴斯克" class="fav-btn absolute top-2 right-2 w-7 h-7 rounded-full bg-light-surface-container-lowest/90 text-light-on-surface-variant inline-flex items-center justify-center">
+                <span class="material-symbols-outlined text-body-md" aria-hidden="true">favorite_border</span>
+              </button>
+            </div>
+            <div class="p-3">
+              <h2 class="font-body text-title-sm text-light-on-surface" data-design-text-token="title-sm">焙茶焦糖巴斯克</h2>
+              <p class="font-label text-label-sm text-light-on-surface-variant mt-0.5" data-design-text-token="label-sm">6 吋 / 切片</p>
+            </div>
+          </div>
+          <div class="px-3 pb-3 flex items-center justify-between">
+            <span class="font-label text-body-md text-light-on-surface tabular-nums" data-design-text-token="body-md">NT$1,180</span>
+            <button type="button" aria-label="加入購物車" class="add-btn w-8 h-8 rounded-full bg-light-primary text-light-on-primary inline-flex items-center justify-center">
+              <span class="material-symbols-outlined text-body-lg" aria-hidden="true">add</span>
+            </button>
+          </div>
+        </article>
+
+        <!-- 04 -->
+        <article data-order="4" data-price="1480" data-cat="chiffon" data-name="草莓香緹鮮奶油蛋糕" class="catalog-card bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden flex flex-col justify-between">
+          <div>
+            <div class="relative h-28 bg-light-surface-container">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDJQFQXVBmhxotIG27_n5u1OY0hlOw9u6FnFd04CJ5PAzWN2d0luzK-J-ty6M_3xLuuDkLtcZ3xKBBJArO9l_xCAhMFH7wYdo6hETFaCdsSeFXtbrhZaXTSWp1Gx_qukqhPW2aCRtSQ7CODexubA_ETJCUegZRxFAyUxkkQWZfRC_p_xzNet6XuVNgNKeg494xYRDzfFV3g7Zj_ngEv_x5uqaf9IOQGgpVECSQdk9q0Xv26pBemIQpuAiHV7It2wEkK0jA" alt="草莓香緹鮮奶油蛋糕" class="w-full h-full object-cover" data-stitch-original-src="088984150e003451===../../images/cake_strawberry_shortcake.jpg">
+              <button type="button" aria-label="收藏草莓香緹鮮奶油蛋糕" class="fav-btn absolute top-2 right-2 w-7 h-7 rounded-full bg-light-surface-container-lowest/90 text-light-on-surface-variant inline-flex items-center justify-center">
+                <span class="material-symbols-outlined text-body-md" aria-hidden="true">favorite_border</span>
+              </button>
+            </div>
+            <div class="p-3">
+              <h2 class="font-body text-title-sm text-light-on-surface" data-design-text-token="title-sm">草莓香緹蛋糕</h2>
+              <p class="font-label text-label-sm text-light-on-surface-variant mt-0.5" data-design-text-token="label-sm">6 吋 / 切片</p>
+            </div>
+          </div>
+          <div class="px-3 pb-3 flex items-center justify-between">
+            <span class="font-label text-body-md text-light-on-surface tabular-nums" data-design-text-token="body-md">NT$1,480</span>
+            <button type="button" aria-label="加入購物車" class="add-btn w-8 h-8 rounded-full bg-light-primary text-light-on-primary inline-flex items-center justify-center">
+              <span class="material-symbols-outlined text-body-lg" aria-hidden="true">add</span>
+            </button>
+          </div>
+        </article>
+
+        <!-- 05 -->
+        <article data-order="5" data-price="1520" data-cat="basque" data-name="法芙娜黑巧榛果千層" class="catalog-card bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden flex flex-col justify-between">
+          <div>
+            <div class="relative h-28 bg-light-surface-container">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBhQ87mkWNeF4zeYUcbqspIz5uUrUXh9Ccehpd8IZbk4jjoCzYRYQRNw86lOIH8mbVL2J8D0oXhD_-RtaTbM7vf03qG6LdIAHsSZ17AiAz3c270PyDdMnuwUNyQU8iOTZHZY3pQdtS41NEQgVp26HRjkPqdus7Eb95kZCJ0i70-UjeVJHq5hUEHwzX3ju4Y3Krt1XeQAKuaGbP4-g5fX5YgO_vrA0c2IbAfg6eXydf8Fm9i_xAKxalxzA-YTBdB" alt="法芙娜黑巧榛果千層" class="w-full h-full object-cover" data-stitch-original-src="076f45fbbb221a8c===../../images/cake_chocolate_mille.jpg">
+              <button type="button" aria-label="收藏法芙娜黑巧榛果千層" class="fav-btn absolute top-2 right-2 w-7 h-7 rounded-full bg-light-surface-container-lowest/90 text-light-on-surface-variant inline-flex items-center justify-center">
+                <span class="material-symbols-outlined text-body-md" aria-hidden="true">favorite_border</span>
+              </button>
+            </div>
+            <div class="p-3">
+              <h2 class="font-body text-title-sm text-light-on-surface" data-design-text-token="title-sm">法芙娜黑巧千層</h2>
+              <p class="font-label text-label-sm text-light-on-surface-variant mt-0.5" data-design-text-token="label-sm">6 吋 / 切片</p>
+            </div>
+          </div>
+          <div class="px-3 pb-3 flex items-center justify-between">
+            <span class="font-label text-body-md text-light-on-surface tabular-nums" data-design-text-token="body-md">NT$1,520</span>
+            <button type="button" aria-label="加入購物車" class="add-btn w-8 h-8 rounded-full bg-light-primary text-light-on-primary inline-flex items-center justify-center">
+              <span class="material-symbols-outlined text-body-lg" aria-hidden="true">add</span>
+            </button>
+          </div>
+        </article>
+
+        <!-- 06 -->
+        <article data-order="6" data-price="820" data-cat="roll" data-name="鐵觀音白桃生乳捲" class="catalog-card bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden flex flex-col justify-between">
+          <div>
+            <div class="relative h-28 bg-light-surface-container">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrACia3jjVgLgbdm2tIfrRe3avTUI9kLrSCPYW2kPxfkKPTCF5_PgAdJx38z_8DNtxfFBIX5UOxbrU0rANNOHrz9TraDdf3wQtqHUVQBAkh2EsbHTsrPi75r5Sbmqf6h9lUlXTUsDtK9nNft-vtu9NBuZTeDIb7w4ojIP4gPRtw3abMDDzp15bzSRHeYRtPBmqRf5jXKCdFgTgOrHqptO7rkFYWDpBglJs6c0pqgYs9FDNZ6IHhWOIJeocYlK8Py6Q" alt="鐵觀音白桃生乳捲" class="w-full h-full object-cover" data-stitch-original-src="45a917c39014533d===../../images/cake_peach_oolong_roll.jpg">
+              <button type="button" aria-label="收藏鐵觀音白桃生乳捲" class="fav-btn absolute top-2 right-2 w-7 h-7 rounded-full bg-light-surface-container-lowest/90 text-light-on-surface-variant inline-flex items-center justify-center">
+                <span class="material-symbols-outlined text-body-md" aria-hidden="true">favorite_border</span>
+              </button>
+            </div>
+            <div class="p-3">
+              <h2 class="font-body text-title-sm text-light-on-surface" data-design-text-token="title-sm">鐵觀音白桃捲</h2>
+              <p class="font-label text-label-sm text-light-on-surface-variant mt-0.5" data-design-text-token="label-sm">整條 / 切片</p>
+            </div>
+          </div>
+          <div class="px-3 pb-3 flex items-center justify-between">
+            <span class="font-label text-body-md text-light-on-surface tabular-nums" data-design-text-token="body-md">NT$820</span>
+            <button type="button" aria-label="加入購物車" class="add-btn w-8 h-8 rounded-full bg-light-primary text-light-on-primary inline-flex items-center justify-center">
+              <span class="material-symbols-outlined text-body-lg" aria-hidden="true">add</span>
+            </button>
+          </div>
+        </article>
+
+      </div>
+    </main>
+
+    <!-- Bottom Tab Navigation -->
+    <nav aria-label="應用程式導覽" class="fixed bottom-0 inset-x-0 z-30 bg-light-primary text-light-on-primary border-t border-light-primary-container">
+      <div class="max-w-md mx-auto grid grid-cols-4 py-2 px-2">
+        <a href="../app-home/AppHome.html" class="flex flex-col items-center gap-1 py-1 text-light-on-primary/85 hover:text-light-on-primary">
+          <span class="px-4 py-1 inline-flex items-center justify-center">
+            <span class="material-symbols-outlined text-body-lg" aria-hidden="true">home</span>
+          </span>
+          <span class="font-label text-label-sm" data-design-text-token="label-sm">首頁</span>
+        </a>
+
+        <a href="../app-cart/AppCart.html" class="relative flex flex-col items-center gap-1 py-1 text-light-on-primary/85 hover:text-light-on-primary">
+          <span class="px-4 py-1 inline-flex items-center justify-center relative">
+            <span class="material-symbols-outlined text-body-lg" aria-hidden="true">shopping_cart</span>
+            <span id="catalog-cart-badge" class="hidden absolute -top-0.5 right-1.5 min-w-4 h-4 px-1 rounded-full bg-light-surface text-light-primary font-label text-label-sm flex items-center justify-center tabular-nums">0</span>
+          </span>
+          <span class="font-label text-label-sm" data-design-text-token="label-sm">購物車</span>
+        </a>
+
+        <a href="../app-liked/AppLiked.html" class="relative flex flex-col items-center gap-1 py-1 text-light-on-primary/85 hover:text-light-on-primary">
+          <span class="px-4 py-1 inline-flex items-center justify-center relative">
+            <span class="material-symbols-outlined text-body-lg" aria-hidden="true">favorite</span>
+            <span id="liked-badge" class="hidden absolute -top-0.5 right-1.5 min-w-4 h-4 px-1 rounded-full bg-light-surface text-light-primary font-label text-label-sm flex items-center justify-center tabular-nums">0</span>
+          </span>
+          <span class="font-label text-label-sm" data-design-text-token="label-sm">收藏</span>
+        </a>
+
+        <a href="../app-member/AppMember.html" class="flex flex-col items-center gap-1 py-1 text-light-on-primary/85 hover:text-light-on-primary">
+          <span class="px-4 py-1 inline-flex items-center justify-center">
+            <span class="material-symbols-outlined text-body-lg" aria-hidden="true">person</span>
+          </span>
+          <span class="font-label text-label-sm" data-design-text-token="label-sm">會員</span>
+        </a>
+      </div>
+    </nav>
+
+  </div>
+
+  <script>
+    (function () {
+      var chips = document.querySelectorAll('.cat-chip');
+      var gridEl = document.getElementById('catalog-grid');
+      var cards = Array.prototype.slice.call(document.querySelectorAll('.catalog-card'));
+      var countEl = document.getElementById('catalog-count');
+      var searchEl = document.getElementById('catalog-search');
+      var sortEl = document.getElementById('catalog-sort');
+      var activeFilter = 'all';
+
+      function sortCards() {
+        if (!gridEl || !sortEl) return;
+        var mode = sortEl.value;
+        var sorted = cards.slice().sort(function (a, b) {
+          if (mode === 'price-asc') {
+            return (parseInt(a.getAttribute('data-price'), 10) || 0) - (parseInt(b.getAttribute('data-price'), 10) || 0);
+          }
+          if (mode === 'price-desc') {
+            return (parseInt(b.getAttribute('data-price'), 10) || 0) - (parseInt(a.getAttribute('data-price'), 10) || 0);
+          }
+          return (parseInt(a.getAttribute('data-order'), 10) || 0) - (parseInt(b.getAttribute('data-order'), 10) || 0);
+        });
+        sorted.forEach(function (c) {
+          gridEl.appendChild(c);
+        });
+      }
+
+      if (sortEl) sortEl.addEventListener('change', sortCards);
+
+      function filterCards() {
+        var q = searchEl ? searchEl.value.trim().toLowerCase() : '';
+        var visible = 0;
+        cards.forEach(function (c) {
+          var catOk = activeFilter === 'all' || c.getAttribute('data-cat') === activeFilter;
+          var qOk = !q || (c.getAttribute('data-name') || '').toLowerCase().indexOf(q) !== -1;
+          if (catOk && qOk) {
+            c.classList.remove('hidden');
+            visible++;
+          } else {
+            c.classList.add('hidden');
+          }
+        });
+        if (countEl) {
+          countEl.textContent = (visible < 10 ? '0' + visible : String(visible)) + ' ITEMS';
+        }
+      }
+
+      chips.forEach(function (chip) {
+        chip.addEventListener('click', function () {
+          activeFilter = chip.getAttribute('data-filter');
+          chips.forEach(function (c) {
+            var on = c === chip;
+            c.setAttribute('aria-selected', on ? 'true' : 'false');
+            if (on) {
+              c.classList.remove('border', 'border-light-outline-variant', 'bg-light-surface-container-lowest', 'text-light-on-surface');
+              c.classList.add('bg-light-primary', 'text-light-on-primary');
+            } else {
+              c.classList.remove('bg-light-primary', 'text-light-on-primary');
+              c.classList.add('border', 'border-light-outline-variant', 'bg-light-surface-container-lowest', 'text-light-on-surface');
+            }
+          });
+          filterCards();
+        });
+      });
+
+      if (searchEl) searchEl.addEventListener('input', filterCards);
+
+      var badge = document.getElementById('catalog-cart-badge');
+      window.__koboMem = window.__koboMem || { cart: [], liked: [] };
+      try {
+        var qs = new URLSearchParams(window.location.search).get('kobo_s');
+        if (qs) {
+          var data = JSON.parse(qs);
+          if (data && Array.isArray(data.cart)) {
+            window.__koboMem.cart = data.cart;
+            try { localStorage.setItem('kobo_cart', JSON.stringify(data.cart)); } catch (e) {}
+          }
+          if (data && Array.isArray(data.liked)) {
+            window.__koboMem.liked = data.liked;
+            try { localStorage.setItem('kobo_liked', JSON.stringify(data.liked)); } catch (e) {}
+          }
+          try {
+            window.name = 'KOBO_STORE:' + JSON.stringify({
+              cart: data && Array.isArray(data.cart) ? data.cart : [],
+              liked: data && Array.isArray(data.liked) ? data.liked : []
+            });
+          } catch (e) {}
+        }
+      } catch (e) {}
+      document.addEventListener('click', function (e) {
+        var a = e.target && e.target.closest ? e.target.closest('a[href*=".html"]') : null;
+        if (!a) return;
+        var rawHref = a.getAttribute('href') || '';
+        if (!rawHref || rawHref.indexOf('http') === 0) return;
+        var hashIdx = rawHref.indexOf('#');
+        var hash = hashIdx >= 0 ? rawHref.slice(hashIdx) : '';
+        var baseAndQuery = hashIdx >= 0 ? rawHref.slice(0, hashIdx) : rawHref;
+        var qIdx = baseAndQuery.indexOf('?');
+        var base = qIdx >= 0 ? baseAndQuery.slice(0, qIdx) : baseAndQuery;
+        var params = new URLSearchParams(qIdx >= 0 ? baseAndQuery.slice(qIdx + 1) : '');
+        params.set('kobo_s', JSON.stringify({ cart: readStore('kobo_cart'), liked: readStore('kobo_liked') }));
+        a.setAttribute('href', base + '?' + params.toString() + hash);
+      }, true);
+      function readStore(key) {
+        var field = key === 'kobo_liked' ? 'liked' : 'cart';
+        try {
+          var raw = localStorage.getItem(key);
+          if (raw) {
+            var parsed = JSON.parse(raw);
+            if (Array.isArray(parsed)) return parsed;
+          }
+        } catch (e) {}
+        try {
+          if (window.name && window.name.indexOf('KOBO_STORE:') === 0) {
+            var obj = JSON.parse(window.name.slice(11));
+            if (obj && Array.isArray(obj[field])) return obj[field];
+          }
+        } catch (e) {}
+        return Array.isArray(window.__koboMem[field]) ? window.__koboMem[field] : [];
+      }
+      var koboCh = null;
+      try { koboCh = new BroadcastChannel('kobo_store'); } catch (e) {}
+      function saveStore(key, arr) {
+        var field = key === 'kobo_liked' ? 'liked' : 'cart';
+        window.__koboMem[field] = arr;
+        try { localStorage.setItem(key, JSON.stringify(arr)); } catch (e) {}
+        try {
+          var obj = { cart: readStore('kobo_cart'), liked: readStore('kobo_liked') };
+          obj[field] = arr;
+          window.name = 'KOBO_STORE:' + JSON.stringify(obj);
+          if (koboCh) koboCh.postMessage({ type: 'kobo_sync', cart: obj.cart, liked: obj.liked });
+        } catch (e) {}
+      }
+      function syncCartBadge() {
+        var cart = readStore('kobo_cart');
+        var totalQty = cart.reduce(function (acc, it) { return acc + (parseInt(it.qty, 10) || 1); }, 0);
+        if (badge) {
+          badge.textContent = String(totalQty);
+          badge.classList.toggle('hidden', totalQty === 0);
+        }
+      }
+      var likedBadge = document.getElementById('liked-badge');
+      function syncFavIcons() {
+        var liked = readStore('kobo_liked');
+        if (likedBadge) {
+          likedBadge.textContent = String(liked.length);
+          likedBadge.classList.toggle('hidden', liked.length === 0);
+        }
+        document.querySelectorAll('.catalog-card').forEach(function (card) {
+          var name = card.getAttribute('data-name') || '';
+          var btn = card.querySelector('.fav-btn');
+          var icon = btn ? btn.querySelector('.material-symbols-outlined') : null;
+          var isLiked = liked.some(function (it) { return it.name === name; });
+          if (btn) {
+            btn.classList.toggle('text-light-primary', isLiked);
+            btn.classList.toggle('text-light-on-surface-variant', !isLiked);
+            btn.setAttribute('aria-pressed', isLiked ? 'true' : 'false');
+          }
+          if (icon) {
+            icon.textContent = isLiked ? 'favorite' : 'favorite_border';
+            icon.style.fontVariationSettings = isLiked ? "'FILL' 1" : "'FILL' 0";
+          }
+        });
+      }
+      syncCartBadge();
+      syncFavIcons();
+      window.addEventListener('pageshow', function () { syncCartBadge(); syncFavIcons(); });
+      window.addEventListener('storage', function () { syncCartBadge(); syncFavIcons(); });
+      if (koboCh) {
+        koboCh.onmessage = function (ev) {
+          if (ev && ev.data && ev.data.type === 'kobo_sync') {
+            if (Array.isArray(ev.data.cart)) {
+              window.__koboMem.cart = ev.data.cart;
+              try { localStorage.setItem('kobo_cart', JSON.stringify(ev.data.cart)); } catch (e) {}
+            }
+            if (Array.isArray(ev.data.liked)) {
+              window.__koboMem.liked = ev.data.liked;
+              try { localStorage.setItem('kobo_liked', JSON.stringify(ev.data.liked)); } catch (e) {}
+            }
+            syncCartBadge();
+            syncFavIcons();
+          }
+        };
+      }
+
+      document.querySelectorAll('.add-btn').forEach(function (b) {
+        b.addEventListener('click', function () {
+          var card = b.closest('.catalog-card');
+          var name = card ? (card.getAttribute('data-name') || '精選商品') : '精選商品';
+          var price = card ? (parseInt(card.getAttribute('data-price'), 10) || 0) : 0;
+          var metaEl = card ? card.querySelector('p') : null;
+          var meta = metaEl ? metaEl.textContent.trim() : '';
+          var imgEl = card ? card.querySelector('img') : null;
+          var img = imgEl ? imgEl.getAttribute('src') : '';
+          var cart = readStore('kobo_cart');
+          var existing = cart.find(function (c) { return c.name === name; });
+          if (existing) existing.qty = (parseInt(existing.qty, 10) || 1) + 1;
+          else cart.push({ name: name, meta: meta, price: price, img: img, qty: 1 });
+          saveStore('kobo_cart', cart);
+          syncCartBadge();
+          var icon = b.querySelector('.material-symbols-outlined');
+          if (icon) {
+            icon.textContent = 'check';
+            setTimeout(function () { icon.textContent = 'add'; }, 700);
+          }
+        });
+      });
+
+      document.querySelectorAll('.fav-btn').forEach(function (b) {
+        b.addEventListener('click', function () {
+          var card = b.closest('.catalog-card');
+          var name = card ? (card.getAttribute('data-name') || '精選商品') : '精選商品';
+          var price = card ? (parseInt(card.getAttribute('data-price'), 10) || 0) : 0;
+          var metaEl = card ? card.querySelector('p') : null;
+          var meta = metaEl ? metaEl.textContent.trim() : '';
+          var imgEl = card ? card.querySelector('img') : null;
+          var img = imgEl ? imgEl.getAttribute('src') : '';
+          var liked = readStore('kobo_liked');
+          var idx = liked.findIndex(function (it) { return it.name === name; });
+          if (idx >= 0) liked.splice(idx, 1);
+          else liked.push({ name: name, meta: meta, price: price, img: img });
+          saveStore('kobo_liked', liked);
+          syncFavIcons();
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>

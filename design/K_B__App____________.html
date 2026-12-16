@@ -1,0 +1,351 @@
+<!DOCTYPE html><html lang="zh-Hant"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KŌBŌ App — 點數累積與兌換紀錄</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="9d2605f0330480ce===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'light-primary': '#444B33',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#5C6349',
+        'light-on-primary-container': '#D7DFBE',
+        'light-secondary': '#5D6053',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#E2E4D4',
+        'light-on-secondary-container': '#636659',
+        'light-tertiary': '#564352',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#6F5A6A',
+        'light-on-tertiary-container': '#EFD4E7',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FCF9F5',
+        'light-on-background': '#1C1C19',
+        'light-surface': '#FCF9F5',
+        'light-surface-dim': '#DCDAD6',
+        'light-surface-bright': '#FCF9F5',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F6F3EF',
+        'light-surface-container': '#F0EDE9',
+        'light-surface-container-high': '#EBE8E4',
+        'light-surface-container-highest': '#E5E2DE',
+        'light-on-surface': '#1C1C19',
+        'light-surface-variant': '#E3E3D7',
+        'light-on-surface-variant': '#46483F',
+        'light-outline': '#77786E',
+        'light-outline-variant': '#C7C7BC',
+        'light-inverse-surface': '#31302E',
+        'light-inverse-on-surface': '#F3F0EC',
+        'light-inverse-primary': '#C3CAAA',
+        'dark-primary': '#C3CAAA',
+        'dark-on-primary': '#2C331D',
+        'dark-primary-container': '#5C6349',
+        'dark-on-primary-container': '#D7DFBE',
+        'dark-secondary': '#C6C8B9',
+        'dark-on-secondary': '#2F3227',
+        'dark-secondary-container': '#45483C',
+        'dark-on-secondary-container': '#B5B6A8',
+        'dark-tertiary': '#D9BFD2',
+        'dark-on-tertiary': '#3D2B39',
+        'dark-tertiary-container': '#6F5A6A',
+        'dark-on-tertiary-container': '#EFD4E7',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#131311',
+        'dark-on-background': '#E5E2DE',
+        'dark-surface': '#131311',
+        'dark-surface-dim': '#131311',
+        'dark-surface-bright': '#3A3937',
+        'dark-surface-container-lowest': '#0E0E0C',
+        'dark-surface-container-low': '#1C1C19',
+        'dark-surface-container': '#20201D',
+        'dark-surface-container-high': '#2A2A28',
+        'dark-surface-container-highest': '#353532',
+        'dark-on-surface': '#E5E2DE',
+        'dark-surface-variant': '#46483F',
+        'dark-on-surface-variant': '#C7C7BC',
+        'dark-outline': '#919187',
+        'dark-outline-variant': '#46483F',
+        'dark-inverse-surface': '#E5E2DE',
+        'dark-inverse-on-surface': '#31302E',
+        'dark-inverse-primary': '#5A6147',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '2px',
+        'DEFAULT': '4px',
+        'md': '8px',
+        'lg': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '48px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant"', 'sans-serif'],
+        'headline': ['"Cormorant"', 'sans-serif'],
+        'title': ['"Cormorant"', 'sans-serif'],
+        'body': ['"PT Sans"', 'sans-serif'],
+        'label': ['"PT Mono"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '0.5px', fontWeight: '500' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '0px', fontWeight: '500' }],
+        'headline-lg': ['40px', { lineHeight: '46px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '500' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '500' }],
+        'title-lg': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-sm': ['14px', { lineHeight: '20px', letterSpacing: '0.4px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '0.6px', fontWeight: '700' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '180ms',
+        'surface-enter': '300ms',
+        'surface-exit': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,400;0,500;0,600;1,400&amp;family=PT+Mono&amp;family=PT+Sans:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface-container text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col bg-light-surface-container text-light-on-surface pb-10">
+
+    <!-- Task Flow Header with Back Link -->
+    <header class="px-4 pt-5 pb-4 bg-light-surface-container border-b border-light-outline-variant flex items-center gap-3">
+      <a href="../app-member/AppMember.html" aria-label="返回會員中心" class="w-9 h-9 rounded-full border border-light-outline-variant bg-light-surface-container-lowest inline-flex items-center justify-center text-light-on-surface shrink-0">
+        <span class="material-symbols-outlined text-body-lg" aria-hidden="true">west</span>
+      </a>
+      <h1 data-component-id="typography-headline" data-component-type="typography" data-component-variant="display" data-design-text-token="headline-lg-mobile" class="font-headline text-headline-lg-mobile text-light-on-surface">
+        點數與兌換紀錄
+      </h1>
+    </header>
+
+    <main class="flex-1 px-4 pt-4 flex flex-col gap-4">
+      <!-- Points Balance Summary Card -->
+      <section class="bg-light-primary text-light-on-primary rounded-lg p-5 flex flex-col gap-3">
+        <div class="flex items-start justify-between">
+          <div>
+            <span class="font-label text-label-sm opacity-85 block" data-design-text-token="label-sm">目前可用點數</span>
+            <span id="points-balance" class="font-headline text-display-lg-mobile tabular-nums" data-design-text-token="display-lg-mobile">320 pt</span>
+          </div>
+          <span class="px-3 py-1 rounded-full bg-light-on-primary/15 font-label text-label-sm" data-design-text-token="label-sm">KŌBŌ 之友</span>
+        </div>
+
+        <div class="pt-3 border-t border-light-on-primary/20 flex items-center justify-between gap-2">
+          <span class="font-label text-label-sm opacity-90" data-design-text-token="label-sm">每消費 NT$ 100 累積 10 pt</span>
+          <span class="font-label text-label-sm opacity-85 tabular-nums" data-design-text-token="label-sm">年底到期 80 pt</span>
+        </div>
+      </section>
+
+      <!-- Redeemable Rewards -->
+      <section class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-4 flex flex-col gap-3">
+        <div class="flex items-center justify-between">
+          <h2 class="font-body text-label-lg text-light-on-surface" data-design-text-token="label-lg">點數兌換好禮</h2>
+          <span id="redeem-toast" class="hidden font-label text-label-sm text-light-primary" data-design-text-token="label-sm">已兌換至我的票券</span>
+        </div>
+
+        <div class="divide-y divide-light-outline-variant border-t border-light-outline-variant">
+          <div class="py-3 flex items-center justify-between gap-3">
+            <div class="flex flex-col gap-0.5">
+              <span class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">NT$ 100 蛋糕折抵券</span>
+              <span class="font-label text-label-sm text-light-on-surface-variant tabular-nums" data-design-text-token="label-sm">需 100 pt · 結帳時可折抵</span>
+            </div>
+            <button type="button" data-cost="100" data-reward="NT$ 100 蛋糕折抵券" class="redeem-btn shrink-0 px-3.5 py-1.5 rounded-DEFAULT bg-light-primary text-light-on-primary font-body text-label-lg hover:bg-light-primary-container transition-colors duration-state-change ease-state-change">
+              <span data-design-text-token="label-lg">立即兌換</span>
+            </button>
+          </div>
+
+          <div class="py-3 flex items-center justify-between gap-3">
+            <div class="flex flex-col gap-0.5">
+              <span class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">門市手沖茶飲兌換券</span>
+              <span class="font-label text-label-sm text-light-on-surface-variant tabular-nums" data-design-text-token="label-sm">需 150 pt · 青田街內用限定</span>
+            </div>
+            <button type="button" data-cost="150" data-reward="門市手沖茶飲兌換券" class="redeem-btn shrink-0 px-3.5 py-1.5 rounded-DEFAULT bg-light-primary text-light-on-primary font-body text-label-lg hover:bg-light-primary-container transition-colors duration-state-change ease-state-change">
+              <span data-design-text-token="label-lg">立即兌換</span>
+            </button>
+          </div>
+
+          <div class="pt-3 flex items-center justify-between gap-3">
+            <div class="flex flex-col gap-0.5">
+              <span class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">法式沙布列餅乾 4 入組</span>
+              <span class="font-label text-label-sm text-light-on-surface-variant tabular-nums" data-design-text-token="label-sm">需 220 pt · 門市自取兌換</span>
+            </div>
+            <button type="button" data-cost="220" data-reward="法式沙布列餅乾 4 入組" class="redeem-btn shrink-0 px-3.5 py-1.5 rounded-DEFAULT bg-light-primary text-light-on-primary font-body text-label-lg hover:bg-light-primary-container transition-colors duration-state-change ease-state-change">
+              <span data-design-text-token="label-lg">立即兌換</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Points History with Filter Tabs -->
+      <section class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-4 flex flex-col gap-3">
+        <div class="flex items-center justify-between">
+          <h2 class="font-body text-label-lg text-light-on-surface" data-design-text-token="label-lg">點數累積與兌換明細</h2>
+        </div>
+
+        <div class="flex items-center gap-2" role="tablist" aria-label="點數紀錄篩選">
+          <button type="button" role="tab" aria-selected="true" data-pt-filter="all" class="pt-tab px-3.5 py-1.5 rounded-full bg-light-primary text-light-on-primary font-body text-label-lg">
+            <span data-design-text-token="label-lg">全部</span>
+          </button>
+          <button type="button" role="tab" aria-selected="false" data-pt-filter="earn" class="pt-tab px-3.5 py-1.5 rounded-full border border-light-outline-variant bg-light-surface text-light-on-surface font-body text-label-lg">
+            <span data-design-text-token="label-lg">累積紀錄</span>
+          </button>
+          <button type="button" role="tab" aria-selected="false" data-pt-filter="redeem" class="pt-tab px-3.5 py-1.5 rounded-full border border-light-outline-variant bg-light-surface text-light-on-surface font-body text-label-lg">
+            <span data-design-text-token="label-lg">兌換紀錄</span>
+          </button>
+        </div>
+
+        <div id="points-history-list" class="divide-y divide-light-outline-variant border-t border-light-outline-variant">
+          <div data-pt-type="earn" class="pt-row py-3 flex items-center justify-between gap-3">
+            <div class="flex flex-col gap-0.5">
+              <span class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">訂單 #KB20261201 消費累點</span>
+              <span class="font-label text-label-sm text-light-on-surface-variant tabular-nums" data-design-text-token="label-sm">2026-12-01 · 無花果伯爵茶戚風</span>
+            </div>
+            <span class="font-label text-body-md text-light-primary tabular-nums shrink-0" data-design-text-token="body-md">+138 pt</span>
+          </div>
+
+          <div data-pt-type="earn" class="pt-row py-3 flex items-center justify-between gap-3">
+            <div class="flex flex-col gap-0.5">
+              <span class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">訂單 #KB20261115 消費累點</span>
+              <span class="font-label text-label-sm text-light-on-surface-variant tabular-nums" data-design-text-token="label-sm">2026-11-15 · 宇治抹茶栗子生乳捲</span>
+            </div>
+            <span class="font-label text-body-md text-light-primary tabular-nums shrink-0" data-design-text-token="body-md">+78 pt</span>
+          </div>
+
+          <div data-pt-type="redeem" class="pt-row py-3 flex items-center justify-between gap-3">
+            <div class="flex flex-col gap-0.5">
+              <span class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">兌換「NT$ 100 蛋糕折抵券」</span>
+              <span class="font-label text-label-sm text-light-on-surface-variant tabular-nums" data-design-text-token="label-sm">2026-10-28 · 已存入我的票券</span>
+            </div>
+            <span class="font-label text-body-md text-light-on-surface-variant tabular-nums shrink-0" data-design-text-token="body-md">-100 pt</span>
+          </div>
+
+          <div data-pt-type="earn" class="pt-row py-3 flex items-center justify-between gap-3">
+            <div class="flex flex-col gap-0.5">
+              <span class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">KŌBŌ 之友入會暨生日贈點</span>
+              <span class="font-label text-label-sm text-light-on-surface-variant tabular-nums" data-design-text-token="label-sm">2026-10-12 · 會員專屬禮遇</span>
+            </div>
+            <span class="font-label text-body-md text-light-primary tabular-nums shrink-0" data-design-text-token="body-md">+150 pt</span>
+          </div>
+
+          <div data-pt-type="earn" class="pt-row pt-3 flex items-center justify-between gap-3">
+            <div class="flex flex-col gap-0.5">
+              <span class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">青田街門市內用消費累點</span>
+              <span class="font-label text-label-sm text-light-on-surface-variant tabular-nums" data-design-text-token="label-sm">2026-09-20 · 午後茶席</span>
+            </div>
+            <span class="font-label text-body-md text-light-primary tabular-nums shrink-0" data-design-text-token="body-md">+54 pt</span>
+          </div>
+        </div>
+      </section>
+    </main>
+
+  </div>
+
+  <script>
+    (function () {
+      var balance = 320;
+      var balanceEl = document.getElementById('points-balance');
+      var toastEl = document.getElementById('redeem-toast');
+      var listEl = document.getElementById('points-history-list');
+      var tabs = document.querySelectorAll('.pt-tab');
+      var activeFilter = 'all';
+
+      function applyFilter() {
+        document.querySelectorAll('.pt-row').forEach(function (row) {
+          var t = row.getAttribute('data-pt-type');
+          if (activeFilter === 'all' || t === activeFilter) {
+            row.classList.remove('hidden');
+          } else {
+            row.classList.add('hidden');
+          }
+        });
+      }
+
+      tabs.forEach(function (tab) {
+        tab.addEventListener('click', function () {
+          activeFilter = tab.getAttribute('data-pt-filter');
+          tabs.forEach(function (t) {
+            var on = t === tab;
+            t.setAttribute('aria-selected', on ? 'true' : 'false');
+            if (on) {
+              t.classList.remove('border', 'border-light-outline-variant', 'bg-light-surface', 'text-light-on-surface');
+              t.classList.add('bg-light-primary', 'text-light-on-primary');
+            } else {
+              t.classList.remove('bg-light-primary', 'text-light-on-primary');
+              t.classList.add('border', 'border-light-outline-variant', 'bg-light-surface', 'text-light-on-surface');
+            }
+          });
+          applyFilter();
+        });
+      });
+
+      document.querySelectorAll('.redeem-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var cost = parseInt(btn.getAttribute('data-cost'), 10) || 0;
+          var reward = btn.getAttribute('data-reward') || '';
+          if (balance < cost) {
+            if (toastEl) {
+              toastEl.textContent = '點數不足，尚缺 ' + (cost - balance) + ' pt';
+              toastEl.classList.remove('hidden');
+            }
+            return;
+          }
+          balance -= cost;
+          if (balanceEl) balanceEl.textContent = balance + ' pt';
+          if (toastEl) {
+            toastEl.textContent = '已兌換「' + reward + '」';
+            toastEl.classList.remove('hidden');
+          }
+          if (listEl) {
+            var row = document.createElement('div');
+            row.setAttribute('data-pt-type', 'redeem');
+            row.className = 'pt-row py-3 flex items-center justify-between gap-3';
+            row.innerHTML =
+              '<div class="flex flex-col gap-0.5">' +
+                '<span class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">兌換「' + reward + '」</span>' +
+                '<span class="font-label text-label-sm text-light-on-surface-variant tabular-nums" data-design-text-token="label-sm">剛剛 · 已存入我的票券</span>' +
+              '</div>' +
+              '<span class="font-label text-body-md text-light-on-surface-variant tabular-nums shrink-0" data-design-text-token="body-md">-' + cost + ' pt</span>';
+            listEl.insertBefore(row, listEl.firstChild);
+            applyFilter();
+          }
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>
