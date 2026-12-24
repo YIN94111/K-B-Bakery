@@ -6,21 +6,39 @@ import {
   VoucherItem,
 } from '../types/kobo';
 
-const LOCAL_IMG_ATELIER = '/src/assets/images/kobo_atelier_table_1797409341921.jpg';
-const LOCAL_IMG_FIG_CAKE = '/src/assets/images/kobo_fig_cake_1797409343107.jpg';
-const LOCAL_IMG_MATCHA_ROLL = '/src/assets/images/kobo_matcha_roll_1797409342848.jpg';
-const LOCAL_IMG_BASQUE_CAKE = '/src/assets/images/kobo_basque_cake_1797409342855.jpg';
-const LOCAL_IMG_BREADS = '/src/assets/images/kobo_artisan_breads_1797409342736.jpg';
-const LOCAL_IMG_COOKIES = '/src/assets/images/kobo_artisan_cookies_1797409344366.jpg';
-const LOCAL_IMG_STRAWBERRY_CAKE = '/src/assets/images/kobo_strawberry_cake_1797409862939.jpg';
-const LOCAL_IMG_CHOCOLATE_MILLE = '/src/assets/images/kobo_chocolate_mille_1797409863403.jpg';
-const LOCAL_IMG_SALTED_BRIOCHE = '/src/assets/images/kobo_salted_brioche_1797409865242.jpg';
-const LOCAL_IMG_FIG_WALNUT_BOULE = '/src/assets/images/kobo_fig_walnut_boule_1797409864094.jpg';
-const LOCAL_IMG_MATCHA_SHOKUPAN = '/src/assets/images/kobo_matcha_shokupan_1797409865727.jpg';
-const LOCAL_IMG_HOJICHA_PALMIER = '/src/assets/images/kobo_hojicha_palmier_1797409866254.jpg';
-const LOCAL_IMG_MATCHA_SABLE = '/src/assets/images/kobo_matcha_sable_1797410088928.jpg';
-const LOCAL_IMG_EARLGREY_COOKIE = '/src/assets/images/kobo_earlgrey_cookie_1797410088309.jpg';
-const LOCAL_IMG_CHOCOLATE_FINANCIER = '/src/assets/images/kobo_chocolate_financier_1797410088369.jpg';
+import LOCAL_IMG_ATELIER from '../assets/images/kobo_atelier_table_1797409341921.jpg';
+import LOCAL_IMG_FIG_CAKE from '../assets/images/kobo_fig_cake_1797409343107.jpg';
+import LOCAL_IMG_MATCHA_ROLL from '../assets/images/kobo_matcha_roll_1797409342848.jpg';
+import LOCAL_IMG_BASQUE_CAKE from '../assets/images/kobo_basque_cake_1797409342855.jpg';
+import LOCAL_IMG_BREADS from '../assets/images/kobo_artisan_breads_1797409342736.jpg';
+import LOCAL_IMG_COOKIES from '../assets/images/kobo_artisan_cookies_1797409344366.jpg';
+import LOCAL_IMG_STRAWBERRY_CAKE from '../assets/images/kobo_strawberry_cake_1797409862939.jpg';
+import LOCAL_IMG_CHOCOLATE_MILLE from '../assets/images/kobo_chocolate_mille_1797409863403.jpg';
+import LOCAL_IMG_SALTED_BRIOCHE from '../assets/images/kobo_salted_brioche_1797409865242.jpg';
+import LOCAL_IMG_FIG_WALNUT_BOULE from '../assets/images/kobo_fig_walnut_boule_1797409864094.jpg';
+import LOCAL_IMG_MATCHA_SHOKUPAN from '../assets/images/kobo_matcha_shokupan_1797409865727.jpg';
+import LOCAL_IMG_HOJICHA_PALMIER from '../assets/images/kobo_hojicha_palmier_1797409866254.jpg';
+import LOCAL_IMG_MATCHA_SABLE from '../assets/images/kobo_matcha_sable_1797410088928.jpg';
+import LOCAL_IMG_EARLGREY_COOKIE from '../assets/images/kobo_earlgrey_cookie_1797410088309.jpg';
+import LOCAL_IMG_CHOCOLATE_FINANCIER from '../assets/images/kobo_chocolate_financier_1797410088369.jpg';
+
+const LEGACY_LOCAL_IMAGE_MAP: Record<string, string> = {
+  '/src/assets/images/kobo_atelier_table_1797409341921.jpg': LOCAL_IMG_ATELIER,
+  '/src/assets/images/kobo_fig_cake_1797409343107.jpg': LOCAL_IMG_FIG_CAKE,
+  '/src/assets/images/kobo_matcha_roll_1797409342848.jpg': LOCAL_IMG_MATCHA_ROLL,
+  '/src/assets/images/kobo_basque_cake_1797409342855.jpg': LOCAL_IMG_BASQUE_CAKE,
+  '/src/assets/images/kobo_artisan_breads_1797409342736.jpg': LOCAL_IMG_BREADS,
+  '/src/assets/images/kobo_artisan_cookies_1797409344366.jpg': LOCAL_IMG_COOKIES,
+  '/src/assets/images/kobo_strawberry_cake_1797409862939.jpg': LOCAL_IMG_STRAWBERRY_CAKE,
+  '/src/assets/images/kobo_chocolate_mille_1797409863403.jpg': LOCAL_IMG_CHOCOLATE_MILLE,
+  '/src/assets/images/kobo_salted_brioche_1797409865242.jpg': LOCAL_IMG_SALTED_BRIOCHE,
+  '/src/assets/images/kobo_fig_walnut_boule_1797409864094.jpg': LOCAL_IMG_FIG_WALNUT_BOULE,
+  '/src/assets/images/kobo_matcha_shokupan_1797409865727.jpg': LOCAL_IMG_MATCHA_SHOKUPAN,
+  '/src/assets/images/kobo_hojicha_palmier_1797409866254.jpg': LOCAL_IMG_HOJICHA_PALMIER,
+  '/src/assets/images/kobo_matcha_sable_1797410088928.jpg': LOCAL_IMG_MATCHA_SABLE,
+  '/src/assets/images/kobo_earlgrey_cookie_1797410088309.jpg': LOCAL_IMG_EARLGREY_COOKIE,
+  '/src/assets/images/kobo_chocolate_financier_1797410088369.jpg': LOCAL_IMG_CHOCOLATE_FINANCIER,
+};
 
 export const KOBO_IMAGES = {
   cakeFigEarlgrey: LOCAL_IMG_FIG_CAKE,
@@ -43,6 +61,9 @@ export const KOBO_IMAGES = {
 };
 
 export function resolveKoboImage(src: string, hint = ''): string {
+  if (src && LEGACY_LOCAL_IMAGE_MAP[src]) {
+    return LEGACY_LOCAL_IMAGE_MAP[src];
+  }
   const isLegacyUrl =
     !src ||
     src.includes('lh3.googleusercontent.com/aida/') ||
@@ -72,7 +93,7 @@ export function resolveKoboImage(src: string, hint = ''): string {
   if (text.includes('茶室') || text.includes('門市') || text.includes('切片')) {
     return LOCAL_IMG_ATELIER;
   }
-  return src && src.startsWith('/src/assets/images/') ? src : LOCAL_IMG_FIG_CAKE;
+  return LOCAL_IMG_FIG_CAKE;
 }
 
 export const PROMO_SLIDES = [
